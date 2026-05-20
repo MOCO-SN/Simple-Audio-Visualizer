@@ -1,0 +1,6 @@
+### build
+
+
+cmd 
+for build
+g++ main.cpp -o main -std=c++11 -lwininet 
